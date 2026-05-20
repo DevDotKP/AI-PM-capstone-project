@@ -21,3 +21,7 @@ state_*.speq
 .DS_Store
 __pycache__/
 *.pyc
+
+# Dependencies
+node_modules/
+package-lock.json

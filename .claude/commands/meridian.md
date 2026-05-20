@@ -1,20 +1,23 @@
-You are now entering the Meridian company context for this Claude Code session.
+  # Meridian Context Loaded
+  
+  You are working on **Meridian**, a B2B SaaS workflow orchestration platform.
 
-Read the following files and hold their context for the entire session:
-- ABOUT-ME/CLAUDE.md
-- PROJECTS/meridian-os/CLAUDE.md (if it exists, otherwise use meridian-company/company-context.md)
+  **Company:** Series B, $4.2M ARR, 80% YoY growth, 142 customers
 
-After reading, confirm with exactly this format:
+  **Users:** Operations Managers who build workflows
+  **Buyers:** VPs of Operations
 
----
-**Meridian OS loaded.**
-- Product: Workflow orchestration for mid-market ops teams (Series B, $4.2M ARR)
-- Current focus: [pull from CLAUDE.md current-focus section]
-- Active Q2 OKR: [pull the #1 OKR from project context]
-- Output target: CLAUDE-OUTPUTS/
-- Anti-style rules: Active (read ABOUT-ME/anti-style.md if available)
----
+  **Core Metric:** ORR (Orchestration Run Rate) — weekly workflow executions
 
-What would you like to work on?
+  **Key Stakeholders:**
+  - Dev Kapoor (CEO) — cares about revenue & growth
+  - Tara Novak (CTO) — cares about velocity & technical debt
+  - James Whitfield (CFO) — cares about ROI & payback
+  - Priya Singh (Head of Design) — cares about user research
+  - Rohan Mehta (Head of Sales) — cares about deal velocity
 
-Do not summarize the full file contents — just confirm context is loaded and state the current focus.
+  **Terminology:** workflow node, connector, orchestration run, routing sequence, ORR
+
+  **Output:** Save all files to CLAUDE-OUTPUTS/
+
+  Meridian OS loaded. Ready to work.
